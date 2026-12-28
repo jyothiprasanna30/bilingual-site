@@ -1,0 +1,8 @@
+The website was NOT changed. Please fix 6 problem(s):
+
+- jetties.csv, row 8: jetty 'j7' has no Hindi name. Type it in the name_hi column.
+- fares.csv, row 14: the fare from j2 to j3 is already in row 4. Keep only one.
+- routes.csv, row 14: there is no jetty 'j9'. Use an id from jetties.csv.
+- notices.csv, row 4: the notice ends (2026-12-18) before it starts (2026-12-20). Check the two dates.
+- strings.csv, row 19: 'updated' has no Hindi text. Type it in the hi column.
+- pages/safety.en.md, line 9: the link goes to 'river-rules', which is not a page. Fix or remove the link.

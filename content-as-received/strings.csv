@@ -1,0 +1,26 @@
+key,en,hi
+nav.home,Home,मुख्य पृष्ठ
+nav.routes,Routes,मार्ग
+nav.fares,Fares,किराया
+nav.notices,Notices,सूचनाएँ
+nav.contact,Contact,संपर्क
+home.title,Ferries on the Sonmati river,सोनमती नदी पर नाव सेवा
+home.lead,"Four routes, eight jetties, boats every day.","चार मार्ग, आठ घाट, हर दिन नाव।"
+fares.from,From,कहाँ से
+fares.to,To,कहाँ तक
+fares.adult,Adult,वयस्क
+fares.child,Child (5 to 11),बच्चे (5 से 11 वर्ष)
+jetty.ramp,Ramp for wheelchairs,व्हीलचेयर के लिए रैंप
+jetty.window,Ticket window,टिकट खिड़की
+yes,Yes,हाँ
+no,No,नहीं
+notice.until,Until {date},{date} तक
+notice.none,There are no notices today.,आज कोई सूचना नहीं है।
+updated,Updated on {date},
+skip,Skip to the main content,मुख्य सामग्री पर जाएँ
+lang.other,हिन्दी,English
+
+nav.jetties,Jetties,घाट
+jetty.name,Jetty,घाट का नाम
+footer.text,Nadipaar Ferry Co-operative (fictional),नदीपार नौका सहकारी समिति (काल्पनिक)
+

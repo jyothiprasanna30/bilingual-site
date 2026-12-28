@@ -1,0 +1,9 @@
+id,name_en,name_hi,has_ramp,ticket_window
+j1,Bhuvanghat,भुवनघाट,no,06:00-18:00
+j2,Retighat,रेतीघाट,no,05:30-19:30
+j3,Kaswara,कसवारा,yes,06:00-18:00
+j4,Dholpur Char,ढोलपुर चर,yes,none
+j5,Madhupur,मधुपुर,yes,none
+j6,Sonmukh,सोनमुख,yes,none
+j7,Belatoli,,no,06:00-18:00
+j8,Nauka Char,नौका चर,no,05:30-19:30

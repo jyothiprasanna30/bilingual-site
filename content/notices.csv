@@ -1,0 +1,5 @@
+id,from,until,level,text_en,text_hi
+n1,2026-12-01,2027-02-28,info,The winter timetable is running.,सर्दियों की समय-सारणी लागू है।
+n2,2026-12-09,2026-12-12,warning,Low water at Dholpur Char. Boats may be late.,ढोलपुर चर पर पानी कम है। नावें देर से आ सकती हैं।
+n3,2026-12-18,2026-12-20,warning,No boats after 16:00 on 20 December.,20 दिसंबर को शाम 4 बजे के बाद नाव नहीं चलेगी।
+n4,2026-12-25,2026-12-25,info,Sunday timetable on 25 December. <b>Carols</b> at Bhuvanghat & Madhupur.,25 दिसंबर को रविवार की समय-सारणी रहेगी।
